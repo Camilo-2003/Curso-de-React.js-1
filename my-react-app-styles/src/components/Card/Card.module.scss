@@ -1,0 +1,32 @@
+$primary: red;
+    
+.card {
+    padding: 10px;
+    border-radius: 10px;
+}
+img {
+    border-radius: 10px;
+    width: 40%;
+    height: 40%;
+    box-shadow: 5px 3px 4px 3px $primary;
+}
+h2 {
+    color: black;
+    text-shadow: 2px 2px 2px $primary;
+}
+p {
+    margin-top: -20px;
+}
+a {
+    padding: 7px;
+    background-color: $primary;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    background-color: black;
+    color: white;
+    transition: background-color 0.4s ease-in-out;
+}

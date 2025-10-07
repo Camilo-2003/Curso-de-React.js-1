@@ -1,0 +1,32 @@
+body {
+    text-align: center;
+    background: black;
+}
+li {
+    font-weight: bold;
+    color: white;
+    list-style: none;
+}
+h2 {
+    text-align: center;
+}
+h3 {
+    color: blue;
+    text-align: center;
+}
+span {
+    color: green;
+    margin-right: 20px;
+    text-align: start;
+}
+.estatic {
+    box-shadow: 2px 2px 3px 4px rgb(31, 158, 9);
+    border-radius: 4px;
+    padding: 10px;
+}
+.dinamic {
+    box-shadow: 2px 2px 3px 4px red;
+    border-radius: 4px;
+    padding: 10px;
+    text-align: left;
+}
